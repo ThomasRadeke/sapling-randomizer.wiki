@@ -3,7 +3,7 @@ For general instructions on how to install and invoke the add-on, see the [main 
 
 ## What the options do
 
-![Sapling Randomizer 0.1.0 invokation dialog]( sapling-randomizer/sapling-randomizer_dialog_0.1.0.png )
+![Sapling Randomizer 0.1.0 invokation dialog]( https://raw.githubusercontent.com/ThomasRadeke/sapling-randomizer/master/sapling-randomizer_dialog_0.1.0.png )
 
 ### Preset
 Choose an existing preset for the original "Sapling" add-on to use. You can add your own presets to this list by exporting a preset using "Sapling". (Known issue: for the .py files to show up in the Preset drop-down, they must be located in the Blender add-ons/curve_add_sapling/presets/ directory. User preset directories don't work yet.) Based on the selected preset, random seeds will be passed to Sapling while generating.
